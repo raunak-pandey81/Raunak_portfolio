@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raunak Pandey — Data Analyst</title>
+<meta name="description" content="Portfolio of Raunak Pandey, a Data Analyst skilled in Power BI, SQL, Python and Excel, turning raw data into actionable business insights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Custom Cursor ===== -->
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- ===== Loader ===== -->
+<div class="loader" id="loader">
+  <div class="loader-text"><span>&lt;</span>loading<span>/&gt;</span></div>
+</div>
+
+<!-- ===== Navbar ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">RP<span class="logo-dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link"><span class="tag">01</span>home</a>
+      <a href="#about" class="nav-link"><span class="tag">02</span>about</a>
+      <a href="#skills" class="nav-link"><span class="tag">03</span>skills</a>
+      <a href="#projects" class="nav-link"><span class="tag">04</span>projects</a>
+      <a href="#experience" class="nav-link"><span class="tag">05</span>certifications</a>
+      <a href="#education" class="nav-link"><span class="tag">06</span>education</a>
+      <a href="#contact" class="nav-link"><span class="tag">07</span>contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">say_hello()</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">// data analyst</p>
+      <h1 class="hero-title">Turning raw data<br> into <span class="highlight">clear decisions.</span></h1>
+      <p class="hero-sub">Detail-oriented Data Analyst fresher skilled in Power BI, SQL, Python, and Excel — with hands-on experience in data wrangling, EDA, and statistical analysis to deliver actionable business insights.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="./img/Raunak.pdf" class="btn btn-ghost" id="resumeBtn">Download CV</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-count="5">0</span><span class="stat-label">Projects</span></div>
+        <div class="stat"><span class="stat-num" data-count="30">0</span><span class="stat-label">SQL Queries+</span></div>
+        <div class="stat"><span class="stat-num" data-count="120">0</span><span class="stat-label">K+ Records Analyzed</span></div>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="terminal-title">raunak@dev: ~/portfolio</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="type-line" id="typeLine1"></p>
+          <p><span class="prompt">$</span> cat skills.json</p>
+          <pre id="typeLine2" class="type-block"></pre>
+          <p class="cursor-line"><span class="prompt">$</span> <span class="blink-cursor">▍</span></p>
+        </div>
+      </div>
+      <div class="float-badge badge-1">🚀 Shipping fast</div>
+      <div class="float-badge badge-2">☕ Fueled by chai</div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint"><span></span>scroll</a>
+</section>
+
+<!-- ===== About ===== -->
+<section id="about" class="section">
+  <p class="section-label">// 02 — about</p>
+  <div class="about-grid reveal">
+    <div class="about-photo">
+      <div class="photo-frame">
+        <img src="profile.jpg" alt="Raunak Pandey" class="photo-img">
+        <div class="photo-tag">Based in India 🇮🇳</div>
+      </div>
+    </div>
+    <div class="about-content">
+      <h2 class="section-title">An analyst who cares about <span class="highlight">clarity.</span></h2>
+      <p>I'm Raunak, a Data Analyst fresher skilled in Power BI, SQL, Python, and Excel, with hands-on experience in data wrangling, exploratory data analysis, and statistical analysis. I enjoy the full journey of a dataset — from cleaning messy raw data to building dashboards that make the story obvious.</p>
+      <p>I'm proficient in building business intelligence dashboards using Pandas, NumPy, and Matplotlib to deliver insights that are actually actionable, not just charts on a page.</p>
+      <div class="about-info">
+        <div><span>Name:</span> Raunak Pandey</div>
+        <div><span>Email:</span> workraunak55@gmail.com</div>
+        <div><span>Phone:</span> +91 8172972305</div>
+        <div><span>Available:</span> Open to Data Analyst roles</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Skills ===== -->
+<section id="skills" class="section section-alt">
+  <p class="section-label">// 03 — skills</p>
+  <h2 class="section-title reveal">Tools of the trade.</h2>
+  <div class="skills-grid reveal">
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>Power BI</span><span>90%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>SQL / MySQL</span><span>85%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>Python (Pandas, NumPy)</span><span>82%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>Microsoft Excel</span><span>88%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="88"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>Data Visualization</span><span>85%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+    </div>
+    <div class="skill-bar-item">
+      <div class="skill-bar-top"><span>EDA &amp; Statistical Analysis</span><span>80%</span></div>
+      <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+    </div>
+  </div>
+  <div class="tag-cloud reveal">
+    <span>Pivot Tables</span><span>VLOOKUP</span><span>DAX</span><span>Google Sheets</span><span>ETL</span>
+    <span>Data Wrangling</span><span>Business Intelligence</span><span>Trend Analysis</span><span>Dashboard Creation</span><span>Matplotlib</span><span>Reporting</span>
+  </div>
+</section>
+
+<!-- ===== Projects ===== -->
+<section id="projects" class="section">
+  <p class="section-label">// 04 — projects</p>
+  <h2 class="section-title reveal">Selected work.</h2>
+  <div class="project-filters reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="powerbi">Power BI</button>
+    <button class="filter-btn" data-filter="sql">SQL</button>
+    <button class="filter-btn" data-filter="python">Python</button>
+  </div>
+  <div class="projects-grid" id="projectsGrid">
+    <article class="project-card reveal" data-cat="powerbi">
+      <div class="project-media grad-1"><span class="project-emoji"><img src="img/img1.png" alt=""></span></div>
+      <div class="project-info">
+        <h3>Adventure Works Sales Dashboard</h3>
+        <p>Interactive Power BI dashboard analyzing 100,000+ rows of sales data — 10+ DAX measures for profit margins and YoY growth, with KPI cards, slicers, and drill-through filters.</p>
+        <div class="project-tags"><span>Power BI</span><span>DAX</span></div>
+        <div class="project-links"><a href="#">Live Demo →</a><a href="https://github.com/raunak-pandey81/Adventure-Works-PowerBI-Dashboard">GitHub</a></div>
+      </div>
+    </article>
+    <article class="project-card reveal" data-cat="powerbi">
+      <div class="project-media grad-2"><span class="project-emoji"><img src="img/img2.png" alt=""></span></div>
+      <div class="project-info">
+        <h3>HR Analytics Dashboard</h3>
+        <p>Monitored attrition across 1,400+ employee records — calculated Attrition Rate (16.2%) and Average Tenure with 8+ visualizations by department, age, and job role.</p>
+        <div class="project-tags"><span>Power BI</span><span>KPI Analysis</span></div>
+        <div class="project-links"><a href="#">Live Demo →</a><a href="https://github.com/raunak-pandey81/HR-Analytics-Dashboard">GitHub</a></div>
+      </div>
+    </article>
+    <article class="project-card reveal" data-cat="python">
+      <div class="project-media grad-3"><span class="project-emoji"><img src="img/img3.png" alt=""></span></div>
+      <div class="project-info">
+        <h3>Customer Shopping Behavior Dashboard</h3>
+        <p>Analyzed 2,800+ customer records using Python and SQL, then built a Power BI dashboard tracking purchase amount, review ratings, and customer segmentation.</p>
+        <div class="project-tags"><span>Python</span><span>SQL</span><span>Power BI</span></div>
+        <div class="project-links"><a href="#">Live Demo →</a><a href="https://github.com/raunak-pandey81/customer-shopping-analysis">GitHub</a></div>
+      </div>
+    </article>
+    <article class="project-card reveal" data-cat="sql">
+      <div class="project-media grad-4"><span class="project-emoji">🗄️</span></div>
+      <div class="project-info">
+        <h3>SQL ClassicModels Database Analysis</h3>
+        <p>Wrote 30+ SQL queries using JOINs, subqueries, GROUP BY, and stored procedures to extract insights on top customers and monthly sales, cutting query execution time by 25%.</p>
+        <div class="project-tags"><span>SQL</span><span>MySQL</span></div>
+        <div class="project-links"><a href="#">Live Demo →</a><a href="#">GitHub</a></div>
+      </div>
+    </article>
+    <article class="project-card reveal" data-cat="python">
+      <div class="project-media grad-5"><span class="project-emoji">🐍</span></div>
+      <div class="project-info">
+        <h3>Python EDA — Pandas, NumPy &amp; Matplotlib</h3>
+        <p>Performed EDA on 20,000+ records — resolved 15%+ missing values for clean, analysis-ready datasets and created 10+ visualizations.</p>
+        <div class="project-tags"><span>Python</span><span>Pandas</span><span>NumPy</span></div>
+        <div class="project-links"><a href="#">Live Demo →</a><a href="#">GitHub</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== Experience ===== -->
+<section id="experience" class="section section-alt">
+  <p class="section-label">// 05 — certifications</p>
+  <h2 class="section-title reveal">Learning &amp; certifications.</h2>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">Present</span>
+        <h3>Data Analyst Training — Ducat Institute</h3>
+        <p>Hands-on training covering data wrangling, dashboarding, and analytics tooling used in industry projects.</p>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">Completed</span>
+        <h3>Data Analyst Course — Udemy</h3>
+        <p>Structured coursework in Power BI, SQL, Python, and Excel for end-to-end data analysis workflows.</p>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <span class="timeline-date">Participant</span>
+        <h3>GUVI HCL Hackathon</h3>
+        <p>Participant Certificate — collaborated under time constraints to solve a data-driven problem statement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Education ===== -->
+<section id="education" class="section">
+  <p class="section-label">// 06 — education</p>
+  <h2 class="section-title reveal">Academic background.</h2>
+  <div class="edu-grid">
+    <div class="edu-card reveal">
+      <div class="edu-icon">🎓</div>
+      <span class="timeline-date">2022 — 2026</span>
+      <h3>B.Tech in Computer Science Engineering</h3>
+      <p>Madhu Vachaspati Institute of Engineering and Technology · CGPA: 7.2</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="section">
+  <p class="section-label">// 07 — contact</p>
+  <h2 class="section-title reveal">Let's talk data.</h2>
+  <div class="contact-grid reveal">
+    <div class="contact-info">
+      <p class="contact-lead">Looking for a Data Analyst? Have a role or project in mind? My inbox is always open.</p>
+      <a href="mailto:workraunak55@gmail.com" class="contact-email">workraunak55@gmail.com</a>
+      <p class="contact-lead" style="margin-top:0.5rem;font-size:1rem;">+91 8172972305</p>
+      <div class="contact-socials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Project inquiry">
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo">RP<span class="logo-dot">.</span></a>
+    <p>© <span id="year"></span> Raunak Pandey. Built with HTML, CSS &amp; JS.</p>
+    <a href="#home" class="back-to-top" id="backToTop">↑ Top</a>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+  emailjs.init("fU48K-qtdCSQqpWJ5");
+</script>
+<script src="script.js"></script>
+</body>
+</html>
